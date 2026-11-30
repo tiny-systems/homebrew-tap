@@ -5,21 +5,21 @@
 class Tiny < Formula
   desc "Self-hosted AI agents on your own Kubernetes"
   homepage "https://tinysystems.io"
-  version "0.19.20"
+  version "0.19.21"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/tiny-systems/tiny/releases/download/v0.19.20/tiny_0.19.20_darwin_amd64.tar.gz"
-      sha256 "75c856b6090f1e26bdae9b8ce738ffb064abe5b189d6555b1adf209894f78459"
+      url "https://github.com/tiny-systems/tiny/releases/download/v0.19.21/tiny_0.19.21_darwin_amd64.tar.gz"
+      sha256 "ecff9f4e5f9702ee17d31dca55acde714ead75c4558722f8aaae28b64b292c1d"
 
       define_method(:install) do
         bin.install "tiny"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/tiny-systems/tiny/releases/download/v0.19.20/tiny_0.19.20_darwin_arm64.tar.gz"
-      sha256 "07aea09ae9769e11dcca3842867727c50ea93f1dec404fddc2bb4f2f3a3d1e9f"
+      url "https://github.com/tiny-systems/tiny/releases/download/v0.19.21/tiny_0.19.21_darwin_arm64.tar.gz"
+      sha256 "a85308679dd89844959d110a39d91eb3bdd54efd3edc3674fe0858ea580551c9"
 
       define_method(:install) do
         bin.install "tiny"
@@ -29,15 +29,15 @@ class Tiny < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/tiny-systems/tiny/releases/download/v0.19.20/tiny_0.19.20_linux_amd64.tar.gz"
-      sha256 "9f95aebbae1fc410e5dc97ada4b1b6794cba0534a9cd3c4bafdc72c408d1ad78"
+      url "https://github.com/tiny-systems/tiny/releases/download/v0.19.21/tiny_0.19.21_linux_amd64.tar.gz"
+      sha256 "b49c90094b6b33a241e3131b15d76dc5d503b1a1d6e7682e630a086848bbd97e"
       define_method(:install) do
         bin.install "tiny"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/tiny-systems/tiny/releases/download/v0.19.20/tiny_0.19.20_linux_arm64.tar.gz"
-      sha256 "2fbe71d0e08b7e2f9e3003cf09a13daaebd5cd19f62c562aeb69470e477cad7d"
+      url "https://github.com/tiny-systems/tiny/releases/download/v0.19.21/tiny_0.19.21_linux_arm64.tar.gz"
+      sha256 "bc6b4f61f9d83ef55a3bc4869364722bcf0a8b30bf71c9ae51dca6f1d38c736e"
       define_method(:install) do
         bin.install "tiny"
       end
