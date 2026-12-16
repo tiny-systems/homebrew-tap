@@ -1,6 +1,6 @@
 cask "tiny-systems" do
-  version "0.1.59"
-  sha256 "9074583970fd9017029a2cf163f654961fb54ec59ec74804eb685b7290b173d2"
+  version "0.1.60"
+  sha256 "5e33a44d3ef44c3fb754ef4a0e2445010370e53a970293704b92228d1803d206"
 
   url "https://github.com/tiny-systems/tiny-systems/releases/download/v#{version}/Tiny-Systems-#{version}.dmg"
   name "Tiny Systems"
@@ -12,7 +12,7 @@ cask "tiny-systems" do
     strategy :github_latest
   end
 
-  depends_on macos: :ventura
+  depends_on macos: :monterey
 
   app "Tiny Systems.app"
 
