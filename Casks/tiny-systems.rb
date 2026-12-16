@@ -1,6 +1,6 @@
 cask "tiny-systems" do
-  version "0.1.63"
-  sha256 "90df26d0c3dad35ffeb269ec07fe152016e133494229ba386a5f2c32883346fd"
+  version "0.1.64"
+  sha256 "6417aa546c897c64a6487daa2a77a0fa03d3ba1d9a7e28e9e8edac352b67bb05"
 
   url "https://github.com/tiny-systems/tiny-systems/releases/download/v#{version}/Tiny-Systems-#{version}.dmg"
   name "Tiny Systems"
